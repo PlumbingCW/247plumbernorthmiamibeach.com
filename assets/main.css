@@ -83,7 +83,7 @@ a:hover{color:var(--bronze-d)}
 .zip-chip.primary{background:#fff;color:var(--saph-d);border-color:#fff}
 /* trust strip */
 .truststrip{background:var(--tint);border-bottom:1px solid var(--line)}
-.truststrip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:16px;padding-bottom:16px}
+.truststrip .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-top:16px;padding-bottom:16px}
 .trust-item{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;color:var(--saph-d);line-height:1.35}
 .trust-item svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--bronze-d);stroke-width:2.2}
 /* layout */
